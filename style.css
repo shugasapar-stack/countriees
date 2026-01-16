@@ -1,0 +1,111 @@
+body {
+  margin: 0;
+  padding: 0;
+}
+.head {
+  display: flex;
+  justify-content: space-between;
+  padding: 20px 50px 20px 50px;
+  border-bottom: solid #f0f0f0;
+}
+.head h1 {
+  font-size: 28px;
+  margin: 0;
+}
+.head img {
+  width: 120px;
+  height: 40px;
+}
+.main {
+  background-color: #fafafa;
+  padding: 20px 50px 20px 50px;
+}
+.pick {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 20px;
+}
+.search {
+  background-color: white;
+  padding: 10px 20px;
+  display: flex;
+  width: 500px;
+  border-radius: 10px;
+  height: 40px;
+}
+.search p {
+  margin: 10px;
+}
+.search img {
+  width: 30px;
+  margin-right: 10px;
+}
+.filter {
+  background-color: white;
+  padding: 10px 20px;
+  border-radius: 10px;
+  height: 40px;
+}
+.filter p {
+  margin: 10px;
+}
+.country {
+  display: flex;
+  flex-direction: column;
+  background-color: white;
+  width: 300px;
+}
+.country h1 {
+  font-size: 23px;
+  margin: 0;
+  margin-bottom: 10px;
+}
+.row {
+  display: flex;
+  gap: 5px;
+  margin-bottom: 10px;
+}
+.row p {
+  margin: 0;
+}
+.info {
+  padding: 20px;
+}
+.bold {
+  font-weight: 700;
+  margin-right: 6px;
+}
+.country img {
+  width: 300px;
+}
+.grid {
+  display: grid;
+  grid-template-areas:
+    "country1 country2 country3 country4"
+    "country5 country6 country7 country8";
+  gap: 50px;
+}
+.country1 {
+  grid-area: country1;
+}
+.country2 {
+  grid-area: country2;
+}
+.country3 {
+  grid-area: country3;
+}
+.country4 {
+  grid-area: country4;
+}
+.country5 {
+  grid-area: country5;
+}
+.country6 {
+  grid-area: country6;
+}
+.country7 {
+  grid-area: country7;
+}
+.country8 {
+  grid-area: country8;
+}
